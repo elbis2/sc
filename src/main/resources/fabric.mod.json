@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "clutchkit",
+	"version": "${version}",
+	"name": "ClutchKit",
+	"description": "PvP, blok koyma ve kacis yardimcisi: blok ipuclari, duvar tirmanis yardimi, mini arka pencere, hedef paneli ve rahat gorsel ayarlar.",
+	"authors": [
+		"Hakan"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/clutchkit/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"com.clutchkit.ClutchKit"
+		],
+		"client": [
+			"com.clutchkit.client.ClutchKitClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
